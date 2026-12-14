@@ -15,7 +15,6 @@ Our goal is to build a reusable data preparation and modeling pipeline that help
 - [Business value](#business-value)
 - [Difficulties we encountered](#difficulties-we-encountered)
 - [What I learned](#what-i-learned)
-- [Current status and remaining work](#current-status-and-remaining-work)
 - [Environment](#environment)
 - [Inputs and reproduction](#inputs-and-reproduction)
 - [Analysis scope](#analysis-scope)
@@ -68,12 +67,6 @@ The potential value is better-informed prioritization, not a demonstrated reduct
 I learned that checking what each row represents is just as important as choosing a model. A copied payment or an incorrect join can change the results even when the code runs without errors. Cleaning rules also need to work beyond the synthetic dataset.
 
 I learned to compare models against simple rules, use time-based validation and keep future information out of predictors. Average precision and results among the highest-ranked donors were more useful for this task than accuracy alone, because giving increases are relatively uncommon. I also learned that a stronger prediction is not proof of an outreach effect, and that clear explanations, reproducible code and honest limitations are part of the final deliverable.
-
-## Current status and remaining work
-
-Data exploration, the notice-aware financial cleaning and the refined four-model comparison are complete as local experiments. The refined comparison passed 10 cleaning behavior tests and 34 comparison checks. Gradient boosting is the leading candidate for further evaluation; logistic regression remains a simpler benchmark.
-
-Before operational use, we still need to confirm the business outcome, review model errors and stability, validate on a new untouched period or real data, and establish how new donor scores will be generated and reviewed. A production dashboard, a current outreach list, calibrated probabilities and measured business benefits are not yet complete. The refined scripts, report and source notebook also need to be included in the GitHub submission; updating this README alone does not publish them.
 
 ## Environment
 
