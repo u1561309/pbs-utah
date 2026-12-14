@@ -1,4 +1,21 @@
-# PBS Utah fundraising EDA
+# PBS Utah donor prediction
+
+## Business problem statement
+
+The [project brief](Business%20Problem%20Statement%20%28PBS%20Utah%29.docx) describes an annual funding gap of about $2 million and limited staff time to research potential major donors. PBS Utah has donor information across Team Approach, UNITE and VPPA, but needs a better way to use it to prioritize fundraising outreach.
+
+Our goal is to build a reusable data preparation and modeling pipeline that helps the Major Gifts team identify promising donors and use its time more effectively. Planned outputs include donor scores and a dashboard to support staff decisions; the project will not automatically contact donors or make final fundraising decisions. The current giving-increase prediction task is a starting point, not a confirmed definition of major-donor potential, and results on synthetic data need validation on real data.
+
+## Table of contents
+
+- [Business problem statement](#business-problem-statement)
+- [Project overview](#project-overview)
+- [Environment](#environment)
+- [Inputs and reproduction](#inputs-and-reproduction)
+- [Analysis scope](#analysis-scope)
+- [Collaboration](#collaboration)
+
+## Project overview
 
 Goal: understand the supplied donor data, prepare validated analytical tables, and document insights useful for later model building. The source data contains synthetic placeholders. Descriptive associations are hypotheses, not estimates of outreach impact or cost savings.
 
@@ -16,7 +33,7 @@ For interactive notebook editing, install JupyterLab in your own environment. Ex
 
 | Notebook | Purpose |
 | --- | --- |
-| `analysis.ipynb` | Descriptive EDA, figures and findings |
+| `analysis.ipynb` | Plain-language stakeholder report with compact tables, giving trends and refreshed outputs |
 | `data_preparation.ipynb` | Source checks, cleanup and reconciliation |
 | `modeling.ipynb` | Historical outcome feasibility, model comparison and consumed final test |
 
@@ -60,4 +77,4 @@ See `objectives.md` for goals and progress, `analysis/data_review.md` for source
 
 Track scripts, objectives, environment requirements, reports and the source-only notebooks. Keep raw exports, row-level derived data, local environments and executed notebook outputs out of the repository. Refresh each copy in `notebooks/` from its corresponding root notebook after edits by stripping execution outputs; preserve the executed working versions.
 
-The local Git repository can be reviewed with `git status` and `git diff`. No GitHub remote is configured by this workflow. Choose the destination repository and visibility before publishing; collaborators need authorized access to the separate raw exports to reproduce results. Review changes in branches and document assumptions alongside results.
+The project is hosted at [u1561309/pbs-utah](https://github.com/u1561309/pbs-utah). Review local changes with `git status` and `git diff`, pull the latest changes before editing, and use branches to review contributions. Collaborators need authorized access to the separate raw exports to reproduce results. Document assumptions alongside results.
